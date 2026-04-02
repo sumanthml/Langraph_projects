@@ -1,0 +1,6 @@
+langgraph
+langchain
+langchain-core
+pandas
+scikit-learn
+pickle-mixin
